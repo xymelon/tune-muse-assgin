@@ -1,0 +1,209 @@
+# Agent Assignments
+# Feature: AI Music Recommendation via Vocal Analysis (001-ai-music-recommend)
+# Generated: 2026-03-29
+# Command: /speckit.agent-assign.assign
+
+agents_scanned:
+  - name: "Frontend Developer"
+    source: "user"
+    description: "Expert frontend developer specializing in modern web technologies, React/Vue/Angular frameworks, UI implementation, and performance optimization"
+  - name: "Backend Architect"
+    source: "user"
+    description: "Senior backend architect specializing in scalable system design, database architecture, API development, and cloud infrastructure"
+  - name: "AI Engineer"
+    source: "user"
+    description: "Expert AI/ML engineer specializing in machine learning model development, deployment, and integration into production systems"
+  - name: "Database Optimizer"
+    source: "user"
+    description: "Expert database specialist focusing on schema design, query optimization, indexing strategies, and performance tuning"
+  - name: "Software Architect"
+    source: "user"
+    description: "Expert software architect specializing in system design, domain-driven design, architectural patterns"
+  - name: "Code Reviewer"
+    source: "user"
+    description: "Expert code reviewer focused on correctness, maintainability, security, and performance"
+  - name: "Security Engineer"
+    source: "user"
+    description: "Expert application security engineer specializing in threat modeling, vulnerability assessment, secure code review"
+
+assignments:
+  # Phase 1: Setup
+  T001:
+    agent: "Frontend Developer"
+    reason: "Frontend project initialization with Vite + React + TypeScript"
+  T002:
+    agent: "Backend Architect"
+    reason: "Python/FastAPI backend project setup and dependency management"
+  T003:
+    agent: "Frontend Developer"
+    reason: "Frontend dependency installation (react-router-dom, meyda, pitchfinder)"
+  T004:
+    agent: "Frontend Developer"
+    reason: "Frontend tooling configuration (ESLint + Prettier)"
+  T005:
+    agent: "Backend Architect"
+    reason: "Backend tooling configuration (Ruff linter)"
+  T006:
+    agent: "Frontend Developer"
+    reason: "CSS design tokens and custom properties definition"
+  T007:
+    agent: "Frontend Developer"
+    reason: "TypeScript type definitions matching API contracts"
+  T008:
+    agent: "Backend Architect"
+    reason: "Pydantic schema definitions for API request/response models"
+
+  # Phase 2: Foundational
+  T009:
+    agent: "Backend Architect"
+    reason: "SQLite database schema creation and initialization with aiosqlite"
+  T010:
+    agent: "Backend Architect"
+    reason: "Async database CRUD operations implementation"
+  T011:
+    agent: "Backend Architect"
+    reason: "FastAPI application entry point, CORS, and health check setup"
+  T012:
+    agent: "Backend Architect"
+    reason: "Backend environment configuration with Pydantic Settings"
+  T013:
+    agent: "Frontend Developer"
+    reason: "React app shell with React Router v7 routing setup"
+  T014:
+    agent: "Frontend Developer"
+    reason: "Frontend API client service with fetch-based functions"
+  T015:
+    agent: "AI Engineer"
+    reason: "Music domain knowledge base curation requiring genre/style expertise"
+
+  # Phase 3: US1 — Tests
+  T016:
+    agent: "Frontend Developer"
+    reason: "Web Audio API and MFCC extraction unit testing"
+  T017:
+    agent: "AI Engineer"
+    reason: "Audio feature to vocal profile mapping tests (pitch Hz → notes, timbre classification)"
+  T018:
+    agent: "Backend Architect"
+    reason: "API endpoint integration testing for POST /analyze"
+  T019:
+    agent: "Backend Architect"
+    reason: "API contract validation and OpenAPI spec verification"
+
+  # Phase 3: US1 — Implementation
+  T020:
+    agent: "Frontend Developer"
+    reason: "MediaRecorder API wrapper for browser audio recording"
+  T021:
+    agent: "Frontend Developer"
+    reason: "Client-side audio analysis with Meyda.js and pitchfinder"
+  T022:
+    agent: "Frontend Developer"
+    reason: "Audio signal quality validation logic"
+  T023:
+    agent: "AI Engineer"
+    reason: "Core vocal analysis: pitch-to-note mapping, timbre classification, mood inference"
+  T024:
+    agent: "AI Engineer"
+    reason: "Hybrid rule engine for matching vocal profiles to song directions"
+  T025:
+    agent: "AI Engineer"
+    reason: "Anthropic API integration for LLM-powered recommendation refinement"
+  T026:
+    agent: "Backend Architect"
+    reason: "API endpoint orchestration tying analyzer, recommender, and LLM together"
+  T027:
+    agent: "Frontend Developer"
+    reason: "Recording UI component with waveform visualization"
+  T028:
+    agent: "Frontend Developer"
+    reason: "Vocal profile visualization with multi-dimension trait display"
+  T029:
+    agent: "Frontend Developer"
+    reason: "Landing page with recorder integration and state management"
+  T030:
+    agent: "Frontend Developer"
+    reason: "Analysis results page with profile and recommendation sections"
+
+  # Phase 4: US3
+  T031:
+    agent: "AI Engineer"
+    reason: "Recommendation scoring logic and confidence threshold testing"
+  T032:
+    agent: "Frontend Developer"
+    reason: "Recommendation card component rendering and interaction tests"
+  T033:
+    agent: "Frontend Developer"
+    reason: "Recommendation card list UI with confidence badges and responsive grid"
+  T034:
+    agent: "Frontend Developer"
+    reason: "AnalysisPage integration with full recommendations display"
+
+  # Phase 5: US2
+  T035:
+    agent: "Backend Architect"
+    reason: "Librosa-based audio feature extraction unit testing"
+  T036:
+    agent: "Backend Architect"
+    reason: "File upload endpoint integration testing"
+  T037:
+    agent: "Backend Architect"
+    reason: "Server-side audio processing with librosa for uploaded files"
+  T038:
+    agent: "Backend Architect"
+    reason: "Multipart file upload API endpoint implementation"
+  T039:
+    agent: "Frontend Developer"
+    reason: "Drag-and-drop file upload UI component"
+  T040:
+    agent: "Frontend Developer"
+    reason: "HomePage dual-mode (record/upload) toggle implementation"
+
+  # Phase 6: US4
+  T041:
+    agent: "Backend Architect"
+    reason: "JWT auth and password hashing unit tests"
+  T042:
+    agent: "Backend Architect"
+    reason: "Auth flow and session endpoints integration tests"
+  T043:
+    agent: "Backend Architect"
+    reason: "User auth service with passlib/python-jose"
+  T044:
+    agent: "Backend Architect"
+    reason: "Auth API endpoints (register, login)"
+  T045:
+    agent: "Backend Architect"
+    reason: "Session history and detail API endpoints with auth"
+  T046:
+    agent: "Backend Architect"
+    reason: "Analyze API auth integration for user session association"
+  T047:
+    agent: "Frontend Developer"
+    reason: "Session history list page with pagination and selection"
+  T048:
+    agent: "Frontend Developer"
+    reason: "Side-by-side vocal profile comparison view"
+  T049:
+    agent: "Frontend Developer"
+    reason: "Login modal, auth context, and auth state management"
+
+  # Phase 7: Polish
+  T050:
+    agent: "Frontend Developer"
+    reason: "Loading states and skeleton screens across all pages"
+  T051:
+    agent: "Frontend Developer"
+    reason: "Error boundary component and user-friendly error states"
+  T052:
+    agent: "Frontend Developer"
+    reason: "Responsive design audit at 320px/768px/1024px breakpoints"
+  T053:
+    agent: "Frontend Developer"
+    reason: "WCAG 2.1 AA accessibility audit and fixes"
+  T054:
+    agent: "Backend Architect"
+    reason: "API request logging middleware for observability"
+  T055:
+    agent: "default"
+    reason: "Cross-stack test suite execution and coverage verification"

@@ -1,0 +1,292 @@
+/**
+ * AudioUploader Component style.
+ *
+ * Drag and drop upload area + File selection button + Upload progress indicator + Error message.
+ * All colors, spacing, rounded corners, etc. are referenced design-tokens.css in CSS Custom properties.
+ */
+
+/* component root container */
+.audio-uploader {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/* ============================================================
+ * Drag area (Drop Zone)
+ * ============================================================ */
+
+.audio-uploader__dropzone {
+  width: 100%;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-6);
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  background-color: var(--color-surface-alt);
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+/* mouseover / Keyboard focus state */
+.audio-uploader__dropzone:hover {
+  border-color: var(--color-primary-light);
+  background-color: var(--color-surface);
+}
+
+.audio-uploader__dropzone:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+  border-color: var(--color-primary);
+}
+
+/* Drag and drop activation state */
+.audio-uploader__dropzone--dragging {
+  border-color: var(--color-primary);
+  background-color: var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+/* Disable interaction while uploading */
+.audio-uploader__dropzone--disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* Drag area icon */
+.audio-uploader__icon {
+  width: 48px;
+  height: 48px;
+  color: var(--color-primary-light);
+  transition: color var(--transition-fast);
+}
+
+.audio-uploader__dropzone:hover .audio-uploader__icon,
+.audio-uploader__dropzone--dragging .audio-uploader__icon {
+  color: var(--color-primary);
+}
+
+/* Drag area prompt text */
+.audio-uploader__prompt {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  margin: 0;
+  text-align: center;
+}
+
+.audio-uploader__hint {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0;
+  text-align: center;
+}
+
+/* Hidden native file input */
+.audio-uploader__input {
+  display: none;
+}
+
+/* ============================================================
+ * File selection button
+ * ============================================================ */
+
+.audio-uploader__browse-button {
+  padding: var(--space-2) var(--space-6);
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.audio-uploader__browse-button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.audio-uploader__browse-button:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+.audio-uploader__browse-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ============================================================
+ * Selected file information card
+ * ============================================================ */
+
+.audio-uploader__file-info {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.audio-uploader__file-icon {
+  width: 24px;
+  height: 24px;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.audio-uploader__file-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.audio-uploader__file-name {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.audio-uploader__file-size {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.audio-uploader__remove-button {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.audio-uploader__remove-button:hover {
+  color: var(--color-error);
+  border-color: var(--color-error-light);
+}
+
+.audio-uploader__remove-button:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+ * upload button
+ * ============================================================ */
+
+.audio-uploader__upload-button {
+  width: 100%;
+  padding: var(--space-3) var(--space-8);
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.audio-uploader__upload-button:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.audio-uploader__upload-button:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+.audio-uploader__upload-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ============================================================
+ * Upload progress bar
+ * ============================================================ */
+
+.audio-uploader__progress {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.audio-uploader__progress-bar-track {
+  width: 100%;
+  height: 8px;
+  background-color: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.audio-uploader__progress-bar-fill {
+  height: 100%;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-normal);
+}
+
+.audio-uploader__progress-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  text-align: center;
+  margin: 0;
+}
+
+/* ============================================================
+ * error message
+ * ============================================================ */
+
+.audio-uploader__error {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background-color: #fff5f5;
+  border: 1px solid var(--color-error-light);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.audio-uploader__error-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-error);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.audio-uploader__error-text {
+  font-size: var(--font-size-sm);
+  color: var(--color-error);
+  margin: 0;
+  line-height: var(--line-height-normal);
+}

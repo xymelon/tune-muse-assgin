@@ -1,0 +1,225 @@
+/**
+ * LoginModal Log in/Register the popup component style.
+ *
+ * use design tokens Define all visual properties.
+ * Contains mask layers, centered pop-up cards, form controls and status styles.
+ */
+
+/* ---------------------------------------------------------------------------
+ * mask layer (Overlay)
+ * Semi-transparent black background, covering the entire viewport, click to close the pop-up window
+ * ------------------------------------------------------------------------- */
+.login-modal__overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: var(--space-4);
+}
+
+/* ---------------------------------------------------------------------------
+ * Pop-up card (Dialog)
+ * Centered white card containing form content
+ * ------------------------------------------------------------------------- */
+.login-modal__dialog {
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  width: 100%;
+  max-width: 400px;
+  padding: var(--space-8);
+  position: relative;
+  font-family: var(--font-family);
+  animation: loginModalFadeIn 200ms ease;
+}
+
+@keyframes loginModalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * close button
+ * ------------------------------------------------------------------------- */
+.login-modal__close {
+  position: absolute;
+  top: var(--space-3);
+  right: var(--space-3);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--color-text-light);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.login-modal__close:hover {
+  color: var(--color-text-primary);
+  background-color: var(--color-surface-alt);
+}
+
+.login-modal__close:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------------------
+ * title
+ * ------------------------------------------------------------------------- */
+.login-modal__title {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-6) 0;
+  text-align: center;
+}
+
+/* ---------------------------------------------------------------------------
+ * form
+ * ------------------------------------------------------------------------- */
+.login-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Form field group: Label + Input box */
+.login-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.login-modal__label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+}
+
+.login-modal__input {
+  width: 100%;
+  padding: var(--space-3) var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  color: var(--color-text-primary);
+  background-color: var(--color-surface);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  box-sizing: border-box;
+}
+
+.login-modal__input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(108, 92, 231, 0.15);
+}
+
+.login-modal__input::placeholder {
+  color: var(--color-text-light);
+}
+
+/* ---------------------------------------------------------------------------
+ * Error message
+ * ------------------------------------------------------------------------- */
+.login-modal__error {
+  padding: var(--space-3) var(--space-4);
+  background-color: rgba(255, 107, 107, 0.1);
+  border: 1px solid var(--color-error-light);
+  border-radius: var(--radius-md);
+  color: var(--color-error);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
+
+/* ---------------------------------------------------------------------------
+ * submit button
+ * ------------------------------------------------------------------------- */
+.login-modal__submit {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  cursor: pointer;
+  transition: background-color var(--transition-fast);
+}
+
+.login-modal__submit:hover:not(:disabled) {
+  background-color: var(--color-primary-dark);
+}
+
+.login-modal__submit:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+.login-modal__submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ---------------------------------------------------------------------------
+ * Mode switching link (login <-> register)
+ * ------------------------------------------------------------------------- */
+.login-modal__toggle {
+  text-align: center;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-2);
+}
+
+.login-modal__toggle-link {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  text-decoration: underline;
+  padding: 0;
+}
+
+.login-modal__toggle-link:hover {
+  color: var(--color-primary-dark);
+}
+
+.login-modal__toggle-link:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------------------
+ * Responsive: Full-width pop-up window on mobile
+ * ------------------------------------------------------------------------- */
+@media (max-width: 480px) {
+  .login-modal__overlay {
+    padding: var(--space-2);
+    align-items: flex-end;
+  }
+
+  .login-modal__dialog {
+    max-width: 100%;
+    padding: var(--space-6);
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  }
+}
