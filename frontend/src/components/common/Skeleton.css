@@ -1,0 +1,41 @@
+/**
+ * Skeleton The skeleton screen loads the placeholder component style.
+ *
+ * use shimmer Animation simulates content loading effect,
+ * The background color and animation color are from design tokens to maintain visual consistency.
+ */
+
+.skeleton {
+  display: block;
+  background-color: var(--color-surface-alt);
+  position: relative;
+  overflow: hidden;
+}
+
+/**
+ * shimmer Sweeping animation:
+ * Move a translucent gradient highlight from left to right,
+ * Visually simulate content being loaded.
+ */
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 100%
+  );
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+  transform: translateX(-100%);
+}
+
+@keyframes skeleton-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}

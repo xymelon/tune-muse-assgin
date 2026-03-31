@@ -1,0 +1,226 @@
+/**
+ * Recommendations Component Styles
+ *
+ * Recommended card grid layout style and use design tokens to maintain visual consistency.
+ * Layout strategy: single column on mobile, desktop (>= 768px) two-column grid.
+ */
+
+/* =============================================
+ * Empty state
+ * ============================================= */
+
+.recommendations-empty {
+  padding: var(--space-8);
+  text-align: center;
+  font-size: var(--font-size-md);
+  color: var(--color-text-light);
+  background-color: var(--color-surface-alt);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+/* =============================================
+ * card grid container
+ * ============================================= */
+
+.recommendations {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .recommendations {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* =============================================
+ * Single recommendation card
+ * ============================================= */
+
+.recommendation-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.recommendation-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+/* =============================================
+ * card header - Genre title + Confidence label
+ * ============================================= */
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface-alt);
+}
+
+.card-genre {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: var(--line-height-tight);
+}
+
+/* =============================================
+ * Confidence label - Three match levels
+ * ============================================= */
+
+.confidence-badge {
+  display: inline-block;
+  flex-shrink: 0;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  white-space: nowrap;
+}
+
+/* High Match - green/success color */
+.badge-high {
+  background-color: var(--color-success);
+  color: #ffffff;
+}
+
+/* Good Match - yellow/warning color */
+.badge-medium {
+  background-color: var(--color-warning);
+  color: var(--color-text-primary);
+}
+
+/* Worth Exploring - blue/secondary color */
+.badge-exploratory {
+  background-color: var(--color-secondary);
+  color: #ffffff;
+}
+
+/* =============================================
+ * card body
+ * ============================================= */
+
+.card-body {
+  padding: var(--space-4) var(--space-5);
+}
+
+/* =============================================
+ * meta information line - Tempo range and difficulty star rating
+ * ============================================= */
+
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.meta-icon {
+  font-size: var(--font-size-md);
+}
+
+.difficulty-stars {
+  color: var(--color-warning);
+  letter-spacing: 1px;
+}
+
+/* =============================================
+ * Text description area
+ * ============================================= */
+
+.mood-alignment {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-primary);
+  margin: 0 0 var(--space-2) 0;
+  line-height: var(--line-height-normal);
+}
+
+.match-explanation {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-4) 0;
+  line-height: var(--line-height-relaxed);
+}
+
+/* =============================================
+ * Reference tracks - foldable area
+ * ============================================= */
+
+.reference-songs {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-3);
+}
+
+.reference-songs__toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-2) 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-primary);
+  transition: color var(--transition-fast);
+}
+
+.reference-songs__toggle:hover {
+  color: var(--color-primary-dark);
+}
+
+.reference-songs__toggle:focus-visible {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.toggle-arrow {
+  font-size: var(--font-size-xs);
+  transition: transform var(--transition-fast);
+}
+
+.toggle-arrow--open {
+  transform: rotate(180deg);
+}
+
+.reference-songs__list {
+  list-style: none;
+  margin: var(--space-2) 0 0 0;
+  padding: 0;
+}
+
+.reference-songs__item {
+  padding: var(--space-1) 0;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-normal);
+}
+
+.reference-songs__item::before {
+  content: "\266B\0020";
+  color: var(--color-primary-light);
+}

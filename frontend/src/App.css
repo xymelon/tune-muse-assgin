@@ -1,0 +1,125 @@
+/**
+ * Application root layout container and navigation bar styles.
+ *
+ * Uses spacing variables defined in design-tokens, centered with max-width and full viewport height.
+ */
+
+/* ---------------------------------------------------------------------------
+ * Navigation Bar
+ * ------------------------------------------------------------------------- */
+.app-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-6);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-family);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.app-nav__brand {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.app-nav__brand:hover {
+  color: var(--color-primary-dark);
+}
+
+.app-nav__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.app-nav__link {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.app-nav__link:hover {
+  color: var(--color-primary);
+  background-color: var(--color-surface-alt);
+}
+
+.app-nav__link:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+.app-nav__user {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.app-nav__button {
+  padding: var(--space-2) var(--space-4);
+  border: none;
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.app-nav__button:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+.app-nav__button--primary {
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+}
+
+.app-nav__button--primary:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.app-nav__button--secondary {
+  background-color: var(--color-surface-alt);
+  color: var(--color-text-secondary);
+}
+
+.app-nav__button--secondary:hover {
+  background-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+/* ---------------------------------------------------------------------------
+ * Main Content Container
+ * ------------------------------------------------------------------------- */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4);
+  min-height: 100vh;
+}
+
+/* Responsive: reduce navigation bar spacing on small screens */
+@media (max-width: 480px) {
+  .app-nav {
+    padding: var(--space-2) var(--space-3);
+  }
+
+  .app-nav__user {
+    display: none;
+  }
+}

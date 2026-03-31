@@ -1,0 +1,629 @@
+[
+  {
+    "id": "classic_ballad",
+    "genre": "Ballad",
+    "sub_style": "Classic Ballad",
+    "tempo_range": { "low": 60, "high": 85 },
+    "key_range": { "low": "Bb2", "high": "F4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.2, 0.5], "energy": [0.1, 0.4], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.6, 1.0], "brightness": [0.1, 0.5], "breathiness": [0.3, 0.7] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["vibrato", "legato", "dynamic_range"],
+    "description": "Classic ballads featuring sustained melodic lines with emotional depth. Emphasizes vocal warmth and control over a slow, steady accompaniment. Ideal for singers who can convey feeling through subtle dynamics.",
+    "example_songs": ["Someone Like You -- Adele", "Yesterday -- The Beatles", "月半小夜曲 -- 李克勤"],
+    "explanation_templates": [
+      "Your {timbre_label} voice with {pitch_range} range creates the perfect foundation for classic ballads.",
+      "The {mood_label} quality in your singing aligns naturally with ballad-style emotional expression."
+    ],
+    "active": true
+  },
+  {
+    "id": "power_ballad",
+    "genre": "Ballad",
+    "sub_style": "Power Ballad",
+    "tempo_range": { "low": 70, "high": 90 },
+    "key_range": { "low": "A2", "high": "A4" },
+    "vocal_difficulty": 4,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.4, 0.8], "tension": [0.4, 0.8] },
+    "timbre_affinity": { "warmth": [0.4, 0.8], "brightness": [0.5, 0.9], "breathiness": [0.1, 0.4] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["vibrato", "dynamic_range", "belting", "crescendo"],
+    "description": "Dramatic ballads that build from quiet verses to powerful, soaring choruses. Requires strong breath control and the ability to project with intensity while maintaining pitch accuracy at high volumes.",
+    "example_songs": ["I Will Always Love You -- Whitney Houston", "Total Eclipse of the Heart -- Bonnie Tyler", "死了都要爱 -- 信乐团"],
+    "explanation_templates": [
+      "Your {pitch_range} range and strong {timbre_label} tone give you the projection needed for power ballads.",
+      "The {mood_label} intensity in your voice, combined with your dynamic control, suits the dramatic arc of power ballads."
+    ],
+    "active": true
+  },
+  {
+    "id": "jazz_ballad",
+    "genre": "Ballad",
+    "sub_style": "Jazz Ballad",
+    "tempo_range": { "low": 55, "high": 80 },
+    "key_range": { "low": "G2", "high": "E4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.1, 0.3], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.6, 1.0], "brightness": [0.2, 0.6], "breathiness": [0.4, 0.8] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "medium" },
+    "expression_traits": ["vibrato", "legato", "phrasing", "rubato"],
+    "description": "Slow, intimate jazz pieces emphasizing expressive phrasing and tonal nuance. Relies on subtle timing variations (rubato) and a warm, breathy delivery to create an atmosphere of sophistication and introspection.",
+    "example_songs": ["My Funny Valentine -- Chet Baker", "The Nearness of You -- Norah Jones", "夜来香 -- 邓丽君"],
+    "explanation_templates": [
+      "Your {timbre_label} voice quality with its natural breathiness is well-suited to the intimate feel of jazz ballads.",
+      "The {mood_label} character of your singing pairs beautifully with the reflective atmosphere of jazz ballads."
+    ],
+    "active": true
+  },
+  {
+    "id": "synth_pop",
+    "genre": "Pop",
+    "sub_style": "Synth Pop",
+    "tempo_range": { "low": 110, "high": 135 },
+    "key_range": { "low": "C3", "high": "G4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.5, 0.8], "energy": [0.5, 0.8], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.2, 0.6], "brightness": [0.5, 0.9], "breathiness": [0.2, 0.6] },
+    "rhythm_requirements": { "regularity_min": 0.6, "syncopation": "low" },
+    "expression_traits": ["staccato", "pitch_accuracy", "rhythmic_precision"],
+    "description": "Catchy, synthesizer-driven pop with clean vocal lines and electronic textures. Favors rhythmic precision and a bright, forward vocal placement over raw power. Melodies tend to be repetitive and hook-driven.",
+    "example_songs": ["Blinding Lights -- The Weeknd", "Take On Me -- a-ha", "TICK TOCK -- 邓紫棋"],
+    "explanation_templates": [
+      "Your {timbre_label} vocal tone and {rhythm_description} give you a natural fit for synth pop's clean, precise style.",
+      "With your {pitch_range} range and {mood_label} energy, you can deliver the catchy hooks that define synth pop."
+    ],
+    "active": true
+  },
+  {
+    "id": "dance_pop",
+    "genre": "Pop",
+    "sub_style": "Dance Pop",
+    "tempo_range": { "low": 115, "high": 130 },
+    "key_range": { "low": "C3", "high": "A4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.6, 0.9], "energy": [0.7, 1.0], "tension": [0.1, 0.4] },
+    "timbre_affinity": { "warmth": [0.3, 0.6], "brightness": [0.6, 1.0], "breathiness": [0.1, 0.4] },
+    "rhythm_requirements": { "regularity_min": 0.7, "syncopation": "medium" },
+    "expression_traits": ["rhythmic_precision", "pitch_accuracy", "energy_sustain"],
+    "description": "High-energy pop designed for movement and dancing. Demands consistent energy delivery, clear pitch in uptempo passages, and the stamina to maintain vocal quality over driving rhythms.",
+    "example_songs": ["Bad Guy -- Billie Eilish", "Don't Start Now -- Dua Lipa", "热爱105°C的你 -- 阿肆"],
+    "explanation_templates": [
+      "Your {mood_label} energy and {rhythm_description} make you a natural fit for dance pop's high-energy demands.",
+      "The {timbre_label} brightness in your voice cuts through uptempo tracks perfectly for dance pop."
+    ],
+    "active": true
+  },
+  {
+    "id": "indie_pop",
+    "genre": "Pop",
+    "sub_style": "Indie Pop",
+    "tempo_range": { "low": 95, "high": 125 },
+    "key_range": { "low": "B2", "high": "F4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.3, 0.6], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.4, 0.8], "brightness": [0.3, 0.7], "breathiness": [0.4, 0.8] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "low" },
+    "expression_traits": ["breathiness", "phrasing", "understated_dynamics"],
+    "description": "Understated, lo-fi-leaning pop with an emphasis on authenticity over polish. Breathy or slightly imperfect vocal delivery is an asset rather than a flaw, giving the music a personal, handmade feel.",
+    "example_songs": ["Skinny Love -- Bon Iver", "Electric Love -- BORNS", "我好想你 -- 苏打绿"],
+    "explanation_templates": [
+      "Your {timbre_label} voice with its natural breathiness adds the authentic character that indie pop thrives on.",
+      "The {mood_label} tone in your singing gives it the heartfelt, lo-fi quality that defines great indie pop."
+    ],
+    "active": true
+  },
+  {
+    "id": "soft_rock",
+    "genre": "Rock",
+    "sub_style": "Soft Rock",
+    "tempo_range": { "low": 80, "high": 115 },
+    "key_range": { "low": "A2", "high": "G4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.3, 0.6], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.3, 0.7], "breathiness": [0.2, 0.5] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["legato", "dynamic_range", "vibrato"],
+    "description": "Melodic rock with acoustic and electric textures, blending warmth with gentle drive. Rewards a smooth, warm vocal delivery with moderate dynamic variation. Accessible and widely appealing.",
+    "example_songs": ["Hotel California -- Eagles", "Wonderwall -- Oasis", "突然好想你 -- 五月天"],
+    "explanation_templates": [
+      "Your {timbre_label} warmth and {pitch_range} range are ideal for the smooth melodic lines in soft rock.",
+      "The {mood_label} feel in your voice pairs naturally with soft rock's blend of warmth and gentle energy."
+    ],
+    "active": true
+  },
+  {
+    "id": "alternative_rock",
+    "genre": "Rock",
+    "sub_style": "Alternative Rock",
+    "tempo_range": { "low": 100, "high": 140 },
+    "key_range": { "low": "G2", "high": "A4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.2, 0.5], "energy": [0.5, 0.9], "tension": [0.5, 0.9] },
+    "timbre_affinity": { "warmth": [0.2, 0.6], "brightness": [0.4, 0.8], "breathiness": [0.1, 0.4] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "medium" },
+    "expression_traits": ["grit", "dynamic_range", "intensity", "staccato"],
+    "description": "Edgy, guitar-driven rock with emotional intensity and dynamic contrast. Values raw expression and tonal grit over classical vocal technique. Sudden shifts between soft and loud passages are common.",
+    "example_songs": ["Creep -- Radiohead", "Smells Like Teen Spirit -- Nirvana", "新宝岛 -- Sakanaction"],
+    "explanation_templates": [
+      "Your {timbre_label} edge and the tension in your voice give you the raw expressiveness alternative rock demands.",
+      "With your {mood_label} intensity and {pitch_range} range, you can deliver the dynamic contrasts that define alternative rock."
+    ],
+    "active": true
+  },
+  {
+    "id": "neo_soul",
+    "genre": "R&B",
+    "sub_style": "Neo-Soul",
+    "tempo_range": { "low": 75, "high": 105 },
+    "key_range": { "low": "Bb2", "high": "F4" },
+    "vocal_difficulty": 4,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.2, 0.5], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.7, 1.0], "brightness": [0.2, 0.5], "breathiness": [0.4, 0.8] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "high" },
+    "expression_traits": ["vibrato", "runs", "phrasing", "dynamic_range", "rubato"],
+    "description": "Organic, groove-based R&B fusing soul, jazz, and hip-hop influences. Demands sophisticated rhythmic feel, melismatic ability, and a warm, resonant vocal tone with expressive phrasing.",
+    "example_songs": ["Bag Lady -- Erykah Badu", "Untitled (How Does It Feel) -- D'Angelo", "如果你也听说 -- 张惠妹"],
+    "explanation_templates": [
+      "Your {timbre_label} warmth and natural {rhythm_description} make you ideally suited for the soulful groove of neo-soul.",
+      "The {mood_label} depth in your voice, combined with your expressive phrasing, is exactly what neo-soul calls for."
+    ],
+    "active": true
+  },
+  {
+    "id": "contemporary_rnb",
+    "genre": "R&B",
+    "sub_style": "Contemporary R&B",
+    "tempo_range": { "low": 85, "high": 115 },
+    "key_range": { "low": "C3", "high": "G4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.3, 0.6], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.3, 0.7], "breathiness": [0.3, 0.7] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "medium" },
+    "expression_traits": ["runs", "vibrato", "falsetto", "dynamic_range"],
+    "description": "Modern R&B blending smooth vocal delivery with electronic production elements. Balances technical vocal skill (runs, falsetto transitions) with a laid-back, groove-oriented feel.",
+    "example_songs": ["Blinding Lights -- The Weeknd", "Love On Top -- Beyonce", "说散就散 -- 袁娅维"],
+    "explanation_templates": [
+      "Your {timbre_label} smoothness and {pitch_range} range let you navigate the melodic complexity of contemporary R&B.",
+      "The {mood_label} quality and rhythmic feel in your voice are a natural match for modern R&B grooves."
+    ],
+    "active": true
+  },
+  {
+    "id": "singer_songwriter_folk",
+    "genre": "Folk",
+    "sub_style": "Singer-Songwriter Folk",
+    "tempo_range": { "low": 75, "high": 110 },
+    "key_range": { "low": "A2", "high": "E4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.1, 0.4], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.2, 0.6], "breathiness": [0.3, 0.7] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "low" },
+    "expression_traits": ["phrasing", "storytelling", "dynamic_range", "legato"],
+    "description": "Intimate, narrative-driven folk centered on lyrical storytelling and emotional honesty. The vocal delivery should feel conversational and unforced, with natural dynamics that follow the story arc.",
+    "example_songs": ["Fast Car -- Tracy Chapman", "The Night We Met -- Lord Huron", "南山南 -- 马頔"],
+    "explanation_templates": [
+      "Your {timbre_label} voice carries a narrative warmth that is perfect for singer-songwriter folk storytelling.",
+      "The {mood_label} honesty in your singing brings the emotional authenticity that folk music demands."
+    ],
+    "active": true
+  },
+  {
+    "id": "acoustic_folk",
+    "genre": "Folk",
+    "sub_style": "Acoustic Folk",
+    "tempo_range": { "low": 80, "high": 120 },
+    "key_range": { "low": "B2", "high": "E4" },
+    "vocal_difficulty": 1,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.2, 0.5], "tension": [0.1, 0.3] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.3, 0.7], "breathiness": [0.2, 0.6] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["legato", "phrasing", "natural_tone"],
+    "description": "Simple, acoustic-instrument-backed folk with straightforward melodies. The most accessible vocal style, rewarding a natural, unadorned singing voice. Perfect for beginners building confidence.",
+    "example_songs": ["Blowin' in the Wind -- Bob Dylan", "Ho Hey -- The Lumineers", "平凡之路 -- 朴树"],
+    "explanation_templates": [
+      "Your {timbre_label} natural tone and {pitch_range} range are a great starting point for acoustic folk singing.",
+      "The {mood_label} simplicity in your voice fits the honest, unadorned aesthetic of acoustic folk."
+    ],
+    "active": true
+  },
+  {
+    "id": "vocal_jazz",
+    "genre": "Jazz",
+    "sub_style": "Vocal Jazz",
+    "tempo_range": { "low": 90, "high": 140 },
+    "key_range": { "low": "G2", "high": "F4" },
+    "vocal_difficulty": 4,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.3, 0.6], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.3, 0.7], "breathiness": [0.3, 0.7] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "high" },
+    "expression_traits": ["scat", "phrasing", "rubato", "vibrato", "improvisation"],
+    "description": "Swing and bebop-influenced jazz vocal performance requiring rhythmic sophistication, improvisational instinct, and the ability to phrase behind or ahead of the beat. A technically demanding style that rewards musical maturity.",
+    "example_songs": ["Fly Me to the Moon -- Frank Sinatra", "At Last -- Etta James", "我只在乎你 -- 邓丽君"],
+    "explanation_templates": [
+      "Your {timbre_label} quality and sophisticated {rhythm_description} give you the musical maturity that vocal jazz demands.",
+      "The {mood_label} character in your voice, paired with your natural phrasing instinct, suits vocal jazz performance."
+    ],
+    "active": true
+  },
+  {
+    "id": "bossa_nova",
+    "genre": "Jazz",
+    "sub_style": "Bossa Nova",
+    "tempo_range": { "low": 100, "high": 130 },
+    "key_range": { "low": "A2", "high": "E4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.5, 0.8], "energy": [0.2, 0.4], "tension": [0.1, 0.3] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.2, 0.5], "breathiness": [0.5, 0.9] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "medium" },
+    "expression_traits": ["breathiness", "legato", "phrasing", "rubato"],
+    "description": "Brazilian-influenced jazz with a gentle, lilting rhythm and intimate vocal delivery. Prizes a soft, breathy vocal quality and relaxed phrasing that floats over syncopated guitar and percussion patterns.",
+    "example_songs": ["The Girl from Ipanema -- Astrud Gilberto", "Corcovado -- Antonio Carlos Jobim", "小幸运 -- 田馥甄"],
+    "explanation_templates": [
+      "Your {timbre_label} breathiness and gentle delivery create the intimate atmosphere that bossa nova lives in.",
+      "The {mood_label} relaxation in your voice is a natural match for bossa nova's laid-back, swaying rhythm."
+    ],
+    "active": true
+  },
+  {
+    "id": "modern_country",
+    "genre": "Country",
+    "sub_style": "Modern Country",
+    "tempo_range": { "low": 90, "high": 130 },
+    "key_range": { "low": "A2", "high": "F4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.4, 0.8], "energy": [0.3, 0.7], "tension": [0.1, 0.4] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.4, 0.8], "breathiness": [0.2, 0.5] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["storytelling", "twang", "dynamic_range", "legato"],
+    "description": "Contemporary country blending traditional storytelling with pop production values. Features warm, clear vocals with optional light twang. Narrative clarity and emotional directness are key.",
+    "example_songs": ["Before He Cheats -- Carrie Underwood", "Take Me Home, Country Roads -- John Denver", "刚好遇见你 -- 李玉刚"],
+    "explanation_templates": [
+      "Your {timbre_label} warmth and clear delivery are well-suited for the storytelling at the heart of modern country.",
+      "The {mood_label} directness in your voice gives your singing the emotional honesty that modern country values."
+    ],
+    "active": true
+  },
+  {
+    "id": "classic_country",
+    "genre": "Country",
+    "sub_style": "Classic Country",
+    "tempo_range": { "low": 80, "high": 120 },
+    "key_range": { "low": "Bb2", "high": "E4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.2, 0.5], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.6, 1.0], "brightness": [0.3, 0.7], "breathiness": [0.2, 0.5] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["twang", "storytelling", "vibrato", "legato"],
+    "description": "Traditional country rooted in acoustic instrumentation with heartfelt, twangy vocals. Emphasizes sincerity and simplicity, with a warm, resonant delivery that tells stories of everyday life.",
+    "example_songs": ["Ring of Fire -- Johnny Cash", "Jolene -- Dolly Parton", "Crazy -- Patsy Cline"],
+    "explanation_templates": [
+      "Your {timbre_label} vocal resonance and warm tone have the sincerity that classic country singing requires.",
+      "The {mood_label} depth in your voice brings out the honest, heartfelt quality central to classic country."
+    ],
+    "active": true
+  },
+  {
+    "id": "chillwave",
+    "genre": "Electronic",
+    "sub_style": "Chillwave",
+    "tempo_range": { "low": 90, "high": 115 },
+    "key_range": { "low": "C3", "high": "E4" },
+    "vocal_difficulty": 1,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.2, 0.4], "tension": [0.1, 0.3] },
+    "timbre_affinity": { "warmth": [0.4, 0.8], "brightness": [0.2, 0.5], "breathiness": [0.5, 0.9] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "low" },
+    "expression_traits": ["breathiness", "understated_dynamics", "legato"],
+    "description": "Dreamy, lo-fi electronic music with hazy, reverb-drenched vocals. The voice acts as another texture in the mix rather than the focal point. Breathy, relaxed delivery with minimal dynamic variation.",
+    "example_songs": ["Midnight City -- M83", "Myth -- Beach House", "光年之外 -- 邓紫棋"],
+    "explanation_templates": [
+      "Your {timbre_label} breathiness and laid-back delivery are perfect for the dreamy textures of chillwave.",
+      "The {mood_label} calm in your voice blends naturally with chillwave's hazy, atmospheric soundscapes."
+    ],
+    "active": true
+  },
+  {
+    "id": "ambient_vocal",
+    "genre": "Electronic",
+    "sub_style": "Ambient Vocal",
+    "tempo_range": { "low": 60, "high": 100 },
+    "key_range": { "low": "C3", "high": "D4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.0, 0.3], "tension": [0.1, 0.4] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.1, 0.4], "breathiness": [0.6, 1.0] },
+    "rhythm_requirements": { "regularity_min": 0.2, "syncopation": "low" },
+    "expression_traits": ["breathiness", "legato", "sustained_tones", "dynamic_range"],
+    "description": "Ethereal, space-filling vocal work over ambient electronic textures. The voice becomes an instrument of pure tone and atmosphere. Rewards long, controlled breaths and a naturally airy vocal quality.",
+    "example_songs": ["Only Time -- Enya", "Teardrop -- Massive Attack", "画 -- 赵雷"],
+    "explanation_templates": [
+      "Your {timbre_label} airy quality and breath control let you create the floating vocal textures ambient music requires.",
+      "The {mood_label} tranquility in your voice is a natural fit for ambient vocal's meditative atmosphere."
+    ],
+    "active": true
+  },
+  {
+    "id": "broadway_musical",
+    "genre": "Musical Theater",
+    "sub_style": "Broadway",
+    "tempo_range": { "low": 80, "high": 140 },
+    "key_range": { "low": "A2", "high": "A4" },
+    "vocal_difficulty": 5,
+    "mood_affinity": { "valence": [0.3, 0.8], "energy": [0.5, 0.9], "tension": [0.3, 0.8] },
+    "timbre_affinity": { "warmth": [0.4, 0.8], "brightness": [0.5, 1.0], "breathiness": [0.0, 0.3] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "medium" },
+    "expression_traits": ["belting", "vibrato", "dynamic_range", "diction", "character_voice"],
+    "description": "Classic Broadway musical theater demanding powerful projection, clear diction, and dramatic emotional range. Requires the ability to shift between speaking and singing registers while maintaining character and storytelling.",
+    "example_songs": ["Defying Gravity -- from Wicked", "Memory -- from Cats", "I Dreamed a Dream -- from Les Miserables"],
+    "explanation_templates": [
+      "Your {timbre_label} projection and {pitch_range} range give you the vocal power Broadway demands.",
+      "The {mood_label} dramatic quality in your voice and your dynamic control are made for the musical theater stage."
+    ],
+    "active": true
+  },
+  {
+    "id": "contemporary_musical",
+    "genre": "Musical Theater",
+    "sub_style": "Contemporary Musical",
+    "tempo_range": { "low": 85, "high": 135 },
+    "key_range": { "low": "B2", "high": "G4" },
+    "vocal_difficulty": 4,
+    "mood_affinity": { "valence": [0.3, 0.7], "energy": [0.4, 0.8], "tension": [0.3, 0.7] },
+    "timbre_affinity": { "warmth": [0.3, 0.7], "brightness": [0.4, 0.8], "breathiness": [0.1, 0.5] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "medium" },
+    "expression_traits": ["dynamic_range", "diction", "character_voice", "mixed_voice", "belting"],
+    "description": "Modern musical theater blending pop, rock, and traditional styles. More stylistically flexible than classic Broadway, incorporating contemporary vocal techniques like belt-mix and pop-influenced phrasing.",
+    "example_songs": ["Burn -- from Hamilton", "Waving Through a Window -- from Dear Evan Hansen", "至少还有你 -- 林忆莲"],
+    "explanation_templates": [
+      "Your {timbre_label} versatility and {pitch_range} range let you navigate the stylistic diversity of contemporary musicals.",
+      "The {mood_label} expressiveness in your singing suits the emotional storytelling of modern musical theater."
+    ],
+    "active": true
+  },
+  {
+    "id": "cpop_ballad",
+    "genre": "Chinese Pop (C-Pop)",
+    "sub_style": "C-Pop Ballad",
+    "tempo_range": { "low": 65, "high": 90 },
+    "key_range": { "low": "A2", "high": "F4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.2, 0.5], "energy": [0.1, 0.4], "tension": [0.3, 0.6] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.3, 0.7], "breathiness": [0.3, 0.7] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["vibrato", "legato", "dynamic_range", "falsetto", "phrasing"],
+    "description": "Emotional Chinese pop ballads emphasizing lyrical beauty and vocal emotion. Features smooth melodic lines often moving to falsetto in climactic sections. Requires sensitivity to tonal language phrasing.",
+    "example_songs": ["七里香 -- 周杰伦", "泡沫 -- 邓紫棋", "后来 -- 刘若英"],
+    "explanation_templates": [
+      "Your {timbre_label} voice and {pitch_range} range are ideally suited for the emotional arcs of C-Pop ballads.",
+      "The {mood_label} sensitivity in your singing brings out the lyrical beauty that defines classic C-Pop ballads."
+    ],
+    "active": true
+  },
+  {
+    "id": "cpop_dance",
+    "genre": "Chinese Pop (C-Pop)",
+    "sub_style": "C-Pop Dance",
+    "tempo_range": { "low": 110, "high": 135 },
+    "key_range": { "low": "C3", "high": "G4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.6, 0.9], "energy": [0.6, 0.9], "tension": [0.1, 0.4] },
+    "timbre_affinity": { "warmth": [0.3, 0.6], "brightness": [0.5, 0.9], "breathiness": [0.1, 0.4] },
+    "rhythm_requirements": { "regularity_min": 0.6, "syncopation": "medium" },
+    "expression_traits": ["rhythmic_precision", "pitch_accuracy", "energy_sustain", "staccato"],
+    "description": "Uptempo C-Pop with electronic production and catchy hooks, designed for performance and dance. Favors bright, precise vocals with strong rhythmic delivery and sustained energy throughout.",
+    "example_songs": ["大艺术家 -- 蔡依林", "龙拳 -- 周杰伦", "BANG BANG BANG -- BIGBANG"],
+    "explanation_templates": [
+      "Your {timbre_label} brightness and {rhythm_description} are a perfect match for C-Pop dance tracks.",
+      "With your {mood_label} energy and precise pitch, you have what it takes to deliver infectious C-Pop dance songs."
+    ],
+    "active": true
+  },
+  {
+    "id": "melodic_rap",
+    "genre": "Hip-Hop/Rap",
+    "sub_style": "Melodic Rap",
+    "tempo_range": { "low": 130, "high": 170 },
+    "key_range": { "low": "C3", "high": "E4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.4, 0.7], "tension": [0.3, 0.6] },
+    "timbre_affinity": { "warmth": [0.3, 0.7], "brightness": [0.4, 0.8], "breathiness": [0.2, 0.6] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "high" },
+    "expression_traits": ["rhythmic_precision", "flow", "pitch_bending", "staccato"],
+    "description": "Rap-singing hybrid blending melodic hooks with rhythmic vocal delivery. Requires strong rhythmic instinct, the ability to ride a beat with varied flow patterns, and melodic pitch sense without classical vocal technique.",
+    "example_songs": ["God's Plan -- Drake", "Sunflower -- Post Malone", "差不多先生 -- MC HotDog"],
+    "explanation_templates": [
+      "Your {rhythm_description} and natural {timbre_label} flow make you well-suited for melodic rap's rhythm-melody fusion.",
+      "The {mood_label} vibe in your voice and your rhythmic instinct are a strong match for melodic rap."
+    ],
+    "active": true
+  },
+  {
+    "id": "lofi_hiphop",
+    "genre": "Hip-Hop/Rap",
+    "sub_style": "Lo-Fi Hip-Hop",
+    "tempo_range": { "low": 70, "high": 95 },
+    "key_range": { "low": "C3", "high": "D4" },
+    "vocal_difficulty": 1,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.1, 0.3], "tension": [0.1, 0.3] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.1, 0.4], "breathiness": [0.5, 0.9] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "medium" },
+    "expression_traits": ["breathiness", "understated_dynamics", "phrasing", "legato"],
+    "description": "Relaxed, lo-fi hip-hop with soft, spoken-word-adjacent vocal delivery over warm, crackling beats. The vocals sit deep in the mix, breathy and unhurried. Minimal vocal range or technique required.",
+    "example_songs": ["Coffee -- beabadoobee", "Best Part -- Daniel Caesar", "晴天 -- 周杰伦"],
+    "explanation_templates": [
+      "Your {timbre_label} softness and breathy delivery blend perfectly with lo-fi hip-hop's warm, relaxed aesthetic.",
+      "The {mood_label} calm in your voice is exactly the vibe lo-fi hip-hop is built around."
+    ],
+    "active": true
+  },
+  {
+    "id": "electro_pop",
+    "genre": "Pop",
+    "sub_style": "Electro Pop",
+    "tempo_range": { "low": 118, "high": 140 },
+    "key_range": { "low": "C3", "high": "A4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.6, 0.9], "energy": [0.6, 0.9], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.2, 0.5], "brightness": [0.6, 1.0], "breathiness": [0.1, 0.4] },
+    "rhythm_requirements": { "regularity_min": 0.7, "syncopation": "medium" },
+    "expression_traits": ["pitch_accuracy", "rhythmic_precision", "energy_sustain", "staccato"],
+    "description": "High-energy electronic pop with pulsing synths and driving beats. Demands a bright, cutting vocal tone that can compete with dense electronic arrangements while maintaining rhythmic lock with the production.",
+    "example_songs": ["Poker Face -- Lady Gaga", "Closer -- The Chainsmokers", "存在 -- 汪峰"],
+    "explanation_templates": [
+      "Your {timbre_label} brightness and {rhythm_description} cut through dense electronic arrangements perfectly for electro pop.",
+      "With your {mood_label} energy and precise delivery, you can ride the driving beats of electro pop."
+    ],
+    "active": true
+  },
+  {
+    "id": "acoustic_pop",
+    "genre": "Pop",
+    "sub_style": "Acoustic Pop",
+    "tempo_range": { "low": 85, "high": 115 },
+    "key_range": { "low": "B2", "high": "F4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.5, 0.8], "energy": [0.2, 0.5], "tension": [0.1, 0.3] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.3, 0.7], "breathiness": [0.3, 0.6] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["legato", "phrasing", "natural_tone", "dynamic_range"],
+    "description": "Stripped-back pop centered on acoustic guitar or piano with the voice as the primary instrument. Rewards a natural, conversational singing style with clear pitch and warm dynamics.",
+    "example_songs": ["Thinking Out Loud -- Ed Sheeran", "Stay With Me -- Sam Smith", "小情歌 -- 苏打绿"],
+    "explanation_templates": [
+      "Your {timbre_label} natural quality and {pitch_range} range shine in the intimate setting of acoustic pop.",
+      "The {mood_label} warmth in your voice is a beautiful match for acoustic pop's stripped-back, vocal-forward style."
+    ],
+    "active": true
+  },
+  {
+    "id": "gospel_soul",
+    "genre": "R&B",
+    "sub_style": "Gospel Soul",
+    "tempo_range": { "low": 70, "high": 110 },
+    "key_range": { "low": "A2", "high": "A4" },
+    "vocal_difficulty": 5,
+    "mood_affinity": { "valence": [0.5, 0.9], "energy": [0.5, 0.9], "tension": [0.2, 0.6] },
+    "timbre_affinity": { "warmth": [0.6, 1.0], "brightness": [0.5, 0.9], "breathiness": [0.0, 0.3] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "high" },
+    "expression_traits": ["belting", "runs", "vibrato", "dynamic_range", "improvisation"],
+    "description": "Powerful, emotionally charged vocal performance rooted in gospel tradition. The most technically demanding vocal style, requiring exceptional range, power, melismatic agility, and the ability to improvise emotional passages.",
+    "example_songs": ["I Will Always Love You -- Whitney Houston", "Listen -- Beyonce", "梦醒时分 -- 陈淑桦"],
+    "explanation_templates": [
+      "Your {timbre_label} power and {pitch_range} range reveal the vocal authority that gospel soul demands.",
+      "The {mood_label} passion in your voice and your melismatic ability are a powerful foundation for gospel soul."
+    ],
+    "active": true
+  },
+  {
+    "id": "dream_pop",
+    "genre": "Rock",
+    "sub_style": "Dream Pop",
+    "tempo_range": { "low": 85, "high": 120 },
+    "key_range": { "low": "C3", "high": "E4" },
+    "vocal_difficulty": 2,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.2, 0.4], "tension": [0.1, 0.4] },
+    "timbre_affinity": { "warmth": [0.4, 0.8], "brightness": [0.2, 0.6], "breathiness": [0.5, 0.9] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "low" },
+    "expression_traits": ["breathiness", "legato", "understated_dynamics", "sustained_tones"],
+    "description": "Ethereal, reverb-laden rock with atmospheric guitar textures and floating vocals. The voice blends into the shimmering sonic landscape rather than dominating it. Breathy, understated delivery is the hallmark.",
+    "example_songs": ["Cherry-coloured Funk -- Cocteau Twins", "Space Song -- Beach House", "慢冷 -- 梁静茹"],
+    "explanation_templates": [
+      "Your {timbre_label} breathy quality and gentle delivery create the floating, dreamy atmosphere dream pop lives in.",
+      "The {mood_label} contemplative feel in your voice blends beautifully with dream pop's ethereal textures."
+    ],
+    "active": true
+  },
+  {
+    "id": "punk_rock",
+    "genre": "Rock",
+    "sub_style": "Pop Punk",
+    "tempo_range": { "low": 140, "high": 180 },
+    "key_range": { "low": "A2", "high": "G4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.4, 0.7], "energy": [0.7, 1.0], "tension": [0.5, 0.9] },
+    "timbre_affinity": { "warmth": [0.2, 0.5], "brightness": [0.6, 1.0], "breathiness": [0.0, 0.3] },
+    "rhythm_requirements": { "regularity_min": 0.5, "syncopation": "low" },
+    "expression_traits": ["grit", "energy_sustain", "staccato", "intensity"],
+    "description": "Fast, energetic punk-influenced rock with sharp, aggressive vocal delivery. Prioritizes energy and attitude over technical perfection. Requires stamina to maintain vocal intensity at high tempos.",
+    "example_songs": ["American Idiot -- Green Day", "All the Small Things -- blink-182", "倔强 -- 五月天"],
+    "explanation_templates": [
+      "Your {timbre_label} edge and {mood_label} energy give you the raw intensity pop punk thrives on.",
+      "With your {pitch_range} range and natural drive, you can deliver the high-energy vocal attack pop punk demands."
+    ],
+    "active": true
+  },
+  {
+    "id": "latin_pop",
+    "genre": "Pop",
+    "sub_style": "Latin Pop",
+    "tempo_range": { "low": 95, "high": 130 },
+    "key_range": { "low": "A2", "high": "G4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.6, 0.9], "energy": [0.5, 0.8], "tension": [0.2, 0.5] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.4, 0.8], "breathiness": [0.1, 0.5] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "high" },
+    "expression_traits": ["vibrato", "rhythmic_precision", "dynamic_range", "phrasing"],
+    "description": "Rhythmically rich pop with Latin influences including reggaeton, salsa, and bachata elements. Requires strong rhythmic feel for syncopated patterns and a warm, passionate vocal delivery.",
+    "example_songs": ["Despacito -- Luis Fonsi", "Livin' La Vida Loca -- Ricky Martin", "Bailando -- Enrique Iglesias"],
+    "explanation_templates": [
+      "Your {timbre_label} warmth and {rhythm_description} give you the rhythmic passion Latin pop demands.",
+      "The {mood_label} energy in your voice and your natural rhythmic instinct are a strong match for Latin pop."
+    ],
+    "active": true
+  },
+  {
+    "id": "opera_crossover",
+    "genre": "Musical Theater",
+    "sub_style": "Opera Crossover",
+    "tempo_range": { "low": 55, "high": 100 },
+    "key_range": { "low": "G2", "high": "Bb4" },
+    "vocal_difficulty": 5,
+    "mood_affinity": { "valence": [0.3, 0.7], "energy": [0.4, 0.8], "tension": [0.4, 0.9] },
+    "timbre_affinity": { "warmth": [0.5, 0.9], "brightness": [0.5, 1.0], "breathiness": [0.0, 0.2] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "low" },
+    "expression_traits": ["vibrato", "belting", "dynamic_range", "sustained_tones", "diction"],
+    "description": "Classical-pop fusion combining operatic vocal technique with accessible melodic structures. Demands exceptional breath control, wide dynamic range, and the ability to produce a full, resonant tone across a large pitch range.",
+    "example_songs": ["Time to Say Goodbye -- Andrea Bocelli & Sarah Brightman", "Nessun Dorma -- Luciano Pavarotti", "You Raise Me Up -- Josh Groban"],
+    "explanation_templates": [
+      "Your {timbre_label} resonance and extraordinary {pitch_range} range give you the vocal power for opera crossover.",
+      "The {mood_label} dramatic depth in your voice suits the grand emotional scale of opera crossover perfectly."
+    ],
+    "active": true
+  },
+  {
+    "id": "cpop_rock",
+    "genre": "Chinese Pop (C-Pop)",
+    "sub_style": "C-Pop Rock",
+    "tempo_range": { "low": 100, "high": 140 },
+    "key_range": { "low": "A2", "high": "G4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.3, 0.6], "energy": [0.5, 0.8], "tension": [0.4, 0.8] },
+    "timbre_affinity": { "warmth": [0.3, 0.7], "brightness": [0.4, 0.8], "breathiness": [0.1, 0.4] },
+    "rhythm_requirements": { "regularity_min": 0.4, "syncopation": "medium" },
+    "expression_traits": ["grit", "dynamic_range", "intensity", "vibrato"],
+    "description": "Chinese rock-pop fusion blending guitar-driven arrangements with Chinese melodic sensibility. Requires vocal projection and emotional intensity while navigating tonal language phrasing within rock dynamics.",
+    "example_songs": ["倔强 -- 五月天", "光辉岁月 -- Beyond", "如果有来生 -- 谭维维"],
+    "explanation_templates": [
+      "Your {timbre_label} edge and {pitch_range} range bring the vocal intensity C-Pop rock needs.",
+      "The {mood_label} passion in your voice captures the emotional fire at the heart of Chinese rock-pop."
+    ],
+    "active": true
+  },
+  {
+    "id": "trap_soul",
+    "genre": "R&B",
+    "sub_style": "Trap Soul",
+    "tempo_range": { "low": 120, "high": 150 },
+    "key_range": { "low": "C3", "high": "F4" },
+    "vocal_difficulty": 3,
+    "mood_affinity": { "valence": [0.2, 0.5], "energy": [0.3, 0.6], "tension": [0.3, 0.6] },
+    "timbre_affinity": { "warmth": [0.4, 0.8], "brightness": [0.3, 0.6], "breathiness": [0.4, 0.8] },
+    "rhythm_requirements": { "regularity_min": 0.3, "syncopation": "high" },
+    "expression_traits": ["breathiness", "falsetto", "pitch_bending", "flow"],
+    "description": "Moody R&B layered over trap-influenced beats with heavy 808s. Vocal delivery is breathy and intimate, often employing falsetto and pitch bending. The voice weaves around the beat rather than sitting on top of it.",
+    "example_songs": ["Often -- The Weeknd", "Exchange -- Bryson Tiller", "慢慢喜欢你 -- 莫文蔚"],
+    "explanation_templates": [
+      "Your {timbre_label} intimacy and breathy delivery fit the dark, moody atmosphere of trap soul.",
+      "The {mood_label} moodiness in your voice and your {rhythm_description} are a natural match for trap soul's vibe."
+    ],
+    "active": true
+  }
+]

@@ -1,0 +1,269 @@
+/**
+ * VocalProfile Component style.
+ *
+ * use design tokens Define all visual properties.
+ * Responsive Grid: Mobile 1 column, plate 2 column, desktop 4 Column (No. 5 cards centered across the bottom).
+ */
+
+.vocal-profile {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* ---------------------------------------------------------------------------
+ * confidence indicator
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__confidence {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-surface-alt);
+  border-radius: var(--radius-md);
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+.vocal-profile__confidence-bar {
+  flex: 1;
+  height: 6px;
+  background-color: var(--color-border);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.vocal-profile__confidence-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background-color: var(--color-success);
+  transition: width var(--transition-normal);
+}
+
+.vocal-profile__confidence-value {
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  min-width: 36px;
+  text-align: right;
+}
+
+/* ---------------------------------------------------------------------------
+ * card grid
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .vocal-profile__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .vocal-profile__grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* No. 5 cards (expressive) centered across */
+  .vocal-profile__card:nth-child(5) {
+    grid-column: 2 / 4;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * single feature card
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-fast);
+}
+
+.vocal-profile__card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.vocal-profile__card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.vocal-profile__card-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.vocal-profile__card-title {
+  font-family: var(--font-family);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.vocal-profile__card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.vocal-profile__card-description {
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+
+/* ---------------------------------------------------------------------------
+ * data row(label + value)
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__data-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+}
+
+.vocal-profile__data-label {
+  color: var(--color-text-light);
+}
+
+.vocal-profile__data-value {
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* ---------------------------------------------------------------------------
+ * Visual Measurement Bar (Meter)
+ * for display 0~1 A range of values ​​(such as warmth, brightness, etc.)
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__meter {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.vocal-profile__meter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-family);
+  font-size: var(--font-size-xs);
+}
+
+.vocal-profile__meter-label {
+  color: var(--color-text-light);
+}
+
+.vocal-profile__meter-value {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+}
+
+.vocal-profile__meter-track {
+  height: 6px;
+  background-color: var(--color-surface-alt);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.vocal-profile__meter-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  transition: width var(--transition-normal);
+}
+
+.vocal-profile__meter-fill--secondary {
+  background-color: var(--color-secondary);
+}
+
+.vocal-profile__meter-fill--accent {
+  background-color: var(--color-primary-light);
+}
+
+/* ---------------------------------------------------------------------------
+ * Vocal range bar (Range Bar)
+ * Visual display of where the pitch range starts and ends
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__range-bar {
+  position: relative;
+  height: 8px;
+  background-color: var(--color-surface-alt);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-top: var(--space-1);
+}
+
+.vocal-profile__range-fill {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: linear-gradient(
+    90deg,
+    var(--color-primary-light),
+    var(--color-primary)
+  );
+  transition: all var(--transition-normal);
+}
+
+.vocal-profile__range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-family);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  margin-top: var(--space-1);
+}
+
+/* ---------------------------------------------------------------------------
+ * Emotion tags
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__mood-label {
+  display: inline-block;
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+  border-radius: var(--radius-full);
+  font-family: var(--font-family);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  text-transform: capitalize;
+}
+
+/* ---------------------------------------------------------------------------
+ * tag list (e.g. articulation Label)
+ * ------------------------------------------------------------------------- */
+
+.vocal-profile__tag {
+  display: inline-block;
+  padding: var(--space-1) var(--space-2);
+  background-color: var(--color-surface-alt);
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+}

@@ -1,0 +1,195 @@
+/**
+ * AudioRecorder Component style.
+ *
+ * use design tokens Define all visual properties.
+ * Mobile-first responsive layout, support idle/recording/processing Three states.
+ */
+
+.audio-recorder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* ---------------------------------------------------------------------------
+ * record button
+ * ------------------------------------------------------------------------- */
+
+.audio-recorder__button {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: var(--radius-full);
+  border: 3px solid var(--color-primary);
+  background-color: var(--color-surface);
+  color: var(--color-primary);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  box-shadow: var(--shadow-md);
+}
+
+.audio-recorder__button:hover {
+  background-color: var(--color-primary);
+  color: var(--color-text-on-primary);
+  box-shadow: var(--shadow-lg);
+  transform: scale(1.05);
+}
+
+.audio-recorder__button:focus-visible {
+  outline: 3px solid var(--color-primary-light);
+  outline-offset: 3px;
+}
+
+/* Recording status: red pulse animation */
+.audio-recorder__button--recording {
+  border-color: var(--color-error);
+  background-color: var(--color-error);
+  color: var(--color-text-on-primary);
+  animation: pulse-recording 1.5s ease-in-out infinite;
+}
+
+.audio-recorder__button--recording:hover {
+  background-color: var(--color-error-light);
+  border-color: var(--color-error-light);
+}
+
+/* Processing status: Interaction disabled */
+.audio-recorder__button--processing {
+  border-color: var(--color-text-light);
+  background-color: var(--color-surface-alt);
+  color: var(--color-text-light);
+  cursor: not-allowed;
+  box-shadow: var(--shadow-sm);
+}
+
+.audio-recorder__button--processing:hover {
+  transform: none;
+  box-shadow: var(--shadow-sm);
+}
+
+/* icon inside button */
+.audio-recorder__icon {
+  width: 32px;
+  height: 32px;
+}
+
+/* Stop square icon in recording */
+.audio-recorder__stop-icon {
+  width: 24px;
+  height: 24px;
+  background-color: var(--color-text-on-primary);
+  border-radius: var(--radius-sm);
+}
+
+@keyframes pulse-recording {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 107, 107, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 16px rgba(255, 107, 107, 0);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+ * status indicator
+ * ------------------------------------------------------------------------- */
+
+.audio-recorder__status {
+  font-family: var(--font-family);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.audio-recorder__status--recording {
+  color: var(--color-error);
+}
+
+.audio-recorder__status--processing {
+  color: var(--color-primary);
+}
+
+/* ---------------------------------------------------------------------------
+ * Recording timer
+ * ------------------------------------------------------------------------- */
+
+.audio-recorder__timer {
+  font-family: var(--font-family);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-primary);
+  font-variant-numeric: tabular-nums;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.audio-recorder__timer--active {
+  min-height: 36px;
+  margin-top: var(--space-2);
+}
+
+/* ---------------------------------------------------------------------------
+ * Prompt text
+ * ------------------------------------------------------------------------- */
+
+.audio-recorder__hint {
+  font-family: var(--font-family);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-light);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* ---------------------------------------------------------------------------
+ * Responsive adjustments
+ * ------------------------------------------------------------------------- */
+
+@media (min-width: 768px) {
+  .audio-recorder {
+    padding: var(--space-8);
+  }
+
+  .audio-recorder__button {
+    width: 120px;
+    height: 120px;
+  }
+
+  .audio-recorder__icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .audio-recorder__stop-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* 320px Small screen adaptation: maintain adequate touch target size (minimum 48x48px) */
+@media (max-width: 360px) {
+  .audio-recorder {
+    padding: var(--space-4);
+    gap: var(--space-4);
+  }
+
+  .audio-recorder__button {
+    width: 80px;
+    height: 80px;
+  }
+}
